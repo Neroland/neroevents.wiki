@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-supply-drop/>
+
 # Supply drop
 
 A supply pod falls from the sky near where players are. Be the first to open it.

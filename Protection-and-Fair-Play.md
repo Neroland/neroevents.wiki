@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/protection-and-fair-play/>
+
 # Protection and fair play
 
 Events are meant to be fun for everyone on the server, including people who are not there. This page

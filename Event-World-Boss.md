@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-world-boss/>
+
 # World boss: the Cinder Tyrant
 
 A world boss lands in a space dimension. Team up and bring it down.

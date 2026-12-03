@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/commands/>
+
 # Commands
 
 Everything NeroEvents does from the chat box goes through `/neroevents`. `list`, `status`, `vote`,

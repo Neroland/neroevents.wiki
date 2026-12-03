@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-pirate-raid/>
+
 # Pirate raid
 
 Space pirates and rogue machines land near where players are and attack in waves.

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/consent-and-voting/>
+
 # Consent and voting
 
 With `consentMode=vote`, players decide whether an automatic event goes ahead. This page lists the exact

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-meteor-shower/>
+
 # Meteor shower
 
 Meteors fall over an area for a few minutes. Each one digs a small crater with a hot crater pocket in

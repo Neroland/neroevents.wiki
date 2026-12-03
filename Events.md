@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/events/>
+
 # How events work
 
 NeroEvents runs server-wide events: something is announced, counts down, happens, and is over. This

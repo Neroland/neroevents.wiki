@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/writing-your-own-events/>
+
 # Writing your own events
 
 Every NeroEvents event is a JSON file in a data pack, so a server owner can tune the shipped events,

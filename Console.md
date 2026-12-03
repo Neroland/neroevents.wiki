@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/console/>
+
 # The Event Console
 
 The **Event Console** (`neroevents:event_console`) is the one place to see what is happening on the

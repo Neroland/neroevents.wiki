@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-planetary-storms/>
+
 # Planetary storms
 
 Each Nerospace planet has its own weather: a dust storm on Greenxertz, an ion squall on Cindara and a

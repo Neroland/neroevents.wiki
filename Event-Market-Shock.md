@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-market-shock/>
+
 # Market shock
 
 Traders report a shortage, a glut or a rush on one good, and its price moves for a while.

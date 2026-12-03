@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-alien-invasion/>
+
 # Alien invasion
 
 An alien swarm arrives in a space dimension and attacks an area where players are, in waves.

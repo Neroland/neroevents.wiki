@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/rewards/>
+
 # Rewards
 
 When an event ends well, the players who took part share its rewards. This page explains who counts

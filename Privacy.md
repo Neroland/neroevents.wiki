@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/privacy/>
+
 # Privacy
 
 NeroEvents keeps as little about players as it can, for as short a time as it can, and lets you see,

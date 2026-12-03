@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/gallery/>
+
 # The gallery
 
 `/neroevents gallery` builds a showcase of everything NeroEvents adds, north of where you stand: every block

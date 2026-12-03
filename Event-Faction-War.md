@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-faction-war/>
+
 # Faction war
 
 The two factions with the most members online fight over a ring of war beacons.

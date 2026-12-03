@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/hud-settings/>
+
 # HUD settings
 
 The event messages on your screen are small, can be hidden with one key, and can be moved.

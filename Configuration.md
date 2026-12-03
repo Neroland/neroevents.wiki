@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/configuration/>
+
 # Configuration
 
 NeroEvents reads `config/neroevents.properties` (created on first launch). Every event key below is

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/nerolink-companion/>
+
 # NeroLink app and notifications
 
 If a server runs the NeroLink bridge and you pair the NeroLink app, NeroEvents shows up in the app. The

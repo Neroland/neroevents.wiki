@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroevents/event-solar-storm/>
+
 # Solar storm
 
 A storm of solar radiation sweeps over a whole space dimension.
